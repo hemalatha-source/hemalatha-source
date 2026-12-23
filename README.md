@@ -251,20 +251,58 @@ and host immune responses.**
 
 ## Research Portfolio
 
-This GitHub portfolio is being developed to share
-documented scientific workflows, computational analyses
-and reproducible research examples.
+Explore my computational biology portfolio, covering structural bioinformatics, molecular dynamics, transcriptomics and scientific data analysis.
 
-| Research Area | Portfolio Focus |
-|---|---|
-| Protein Structure Modeling | Comparative structure prediction and evaluation |
-| Molecular Dynamics | Trajectory analysis and scientific visualization |
-| Molecular Docking | Structural interaction analysis |
-| Transcriptomics | RNA-seq data analysis and interpretation |
-| Scientific Computing | Reproducible Python and R workflows |
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+<h3><a href="https://github.com/hemalatha-source/Protein-Structure-Modeling">Protein Structure Modeling</a></h3>
+<a href="https://github.com/hemalatha-source/Protein-Structure-Modeling"><img src="https://raw.githubusercontent.com/hemalatha-source/Protein-Structure-Modeling/main/results/preview.png" width="100%" alt="Protein Structure Modeling demonstration figure"></a>
+<p>Comparative structural alignment, RMSD and displacement analysis.</p>
+<p><a href="https://github.com/hemalatha-source/Protein-Structure-Modeling">Explore Repository</a></p>
+</td>
+<td width="50%" valign="top" align="center">
+<h3><a href="https://github.com/hemalatha-source/Molecular-Dynamics-Analysis">Molecular Dynamics Analysis</a></h3>
+<a href="https://github.com/hemalatha-source/Molecular-Dynamics-Analysis"><img src="https://raw.githubusercontent.com/hemalatha-source/Molecular-Dynamics-Analysis/main/results/preview.png" width="100%" alt="Molecular Dynamics Analysis demonstration figure"></a>
+<p>RMSD, RMSF and radius of gyration analysis.</p>
+<p><a href="https://github.com/hemalatha-source/Molecular-Dynamics-Analysis">Explore Repository</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<h3><a href="https://github.com/hemalatha-source/Molecular-Docking-Analysis">Molecular Docking Analysis</a></h3>
+<a href="https://github.com/hemalatha-source/Molecular-Docking-Analysis"><img src="https://raw.githubusercontent.com/hemalatha-source/Molecular-Docking-Analysis/main/results/preview.png" width="100%" alt="Molecular Docking Analysis demonstration figure"></a>
+<p>Docking score summaries and visualization.</p>
+<p><a href="https://github.com/hemalatha-source/Molecular-Docking-Analysis">Explore Repository</a></p>
+</td>
+<td width="50%" valign="top" align="center">
+<h3><a href="https://github.com/hemalatha-source/RNAseq-Analysis">RNA-seq Bioinformatics</a></h3>
+<a href="https://github.com/hemalatha-source/RNAseq-Analysis"><img src="https://raw.githubusercontent.com/hemalatha-source/RNAseq-Analysis/main/results/preview.png" width="100%" alt="RNA-seq Bioinformatics demonstration figure"></a>
+<p>Count-matrix quality control, normalization and PCA.</p>
+<p><a href="https://github.com/hemalatha-source/RNAseq-Analysis">Explore Repository</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<h3><a href="https://github.com/hemalatha-source/Scientific-Data-Visualization">Scientific Data Visualization</a></h3>
+<a href="https://github.com/hemalatha-source/Scientific-Data-Visualization"><img src="https://raw.githubusercontent.com/hemalatha-source/Scientific-Data-Visualization/main/results/preview.png" width="100%" alt="Scientific Data Visualization demonstration figure"></a>
+<p>Reproducible statistics and scientific figures.</p>
+<p><a href="https://github.com/hemalatha-source/Scientific-Data-Visualization">Explore Repository</a></p>
+</td>
+<td width="50%" valign="top" align="center">
+<h3><a href="https://github.com/hemalatha-source/Published-Research-Workflows">Published Research Workflows</a></h3>
+<br>
+<a href="https://github.com/hemalatha-source/Published-Research-Workflows/blob/main/PUBLICATIONS.md"><img src="https://img.shields.io/badge/Scientific-Publications-597A98?style=for-the-badge" alt="Publications"></a>
+<br><br>
+<a href="https://github.com/hemalatha-source/Published-Research-Workflows/blob/main/REPRODUCIBILITY.md"><img src="https://img.shields.io/badge/Research-Reproducibility-548C81?style=for-the-badge" alt="Reproducibility"></a>
+<br><br>
+<p>Publication index and reproducibility documentation.</p>
+<p><a href="https://github.com/hemalatha-source/Published-Research-Workflows">Explore Repository</a></p>
+</td>
+</tr>
+</table>
 
-Repositories will be added as research materials and
-documentation become available for public sharing.
+> **Data and reproducibility note:** The computational repositories contain educational demonstration workflows and synthetic example datasets. They are not original publication datasets or original manuscript analysis code.
 
 ---
 
