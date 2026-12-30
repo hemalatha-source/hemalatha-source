@@ -26,8 +26,6 @@ National Dong Hwa University, Taiwan
 
 ## My Research at a Glance
 
-## My Research at a Glance
-
 <p align="center">
   <img src="./research-gallery.png" alt="Illustrated overview of my scientific expertise" width="100%">
 </p>
@@ -39,23 +37,6 @@ National Dong Hwa University, Taiwan
   <a href="https://doi.org/10.1186/s13072-026-00688-9">Epigenomics</a>
 </p>
 
-
-<p align="center">
-  <img src="./research-gallery.png" alt="Illustrated overview of my published research" width="100%">
-</p>
-
-<p align="center">
-  <a href="https://doi.org/10.3390/bioengineering10091004">Structural Biology</a> ·
-  <a href="https://doi.org/10.3390/biom12121799">Antimicrobial Peptides</a> ·
-  <a href="https://doi.org/10.4103/tcmj.tcmj_97_21">Viral Immunology</a> ·
-  <a href="https://doi.org/10.1186/s13072-026-00688-9">Epigenomics</a>
-</p>
-
-<p align="center">
-  <sub>Conceptual illustrations based on published research.</sub>
-</p>
-
----
 
 ## About Me
 
